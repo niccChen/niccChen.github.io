@@ -24,7 +24,7 @@ The address above is a deployment target, not a verified live site. If the repos
 - Research review statuses and results reflect the supplied CV; update them when statuses change.
 - The homepage opens with a centered portrait, identity, approved About text, and contact links. Scrolling reveals an unboxed News list and a two-column grid of four category cards (one column on narrow phones). Research and project cards link to independent detail pages.
 - Locally hosted DM Sans and Lora typefaces are licensed under the SIL Open Font License; see assets/fonts/.
-- The current portrait was supplied by the site owner on November 30, 2026; its head-and-shoulders framing is applied with CSS.
+- The current portrait was supplied by the site owner on November 30, 2026; its half-body framing is applied with CSS.
 - No phone number, resume download, invented paper links, or unverified Scholar profile is published.
 - All asset references are relative, so the site can also be hosted under a repository subpath.
 
