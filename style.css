@@ -132,3 +132,17 @@ body{font-weight:400;-webkit-font-smoothing:antialiased}h1{font-size:39px;line-h
 
 /* Original YC monogram shared by the header and browser icons. */
 nav .wordmark{display:flex;align-items:center;flex-shrink:0}.site-logo{display:block;width:40px;height:40px;transition:opacity .2s}a.wordmark:hover .site-logo{opacity:.8}@media(max-width:760px){.site-logo{width:34px;height:34px}}
+
+/* Direct access to public papers, on cards and detail pages. */
+.paper-links,.paper-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.paper-links{margin:18px 0 24px}
+.paper-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:7px 16px;border:1px solid #8eaaa2;border-radius:5px;color:var(--accent);background:#fff;font-size:14px;font-weight:600;line-height:1.5;transition:background .2s,border-color .2s}
+.paper-link:hover{background:#edf6f1;border-color:var(--accent)}
+.work-card-main{display:flex;flex-direction:column;flex:1}
+.work-card-main>p{font-size:14px;color:var(--muted);line-height:1.85;margin-bottom:23px}
+.work-card .work-bottom{flex-wrap:wrap;align-items:center}
+.work-card .paper-actions{gap:8px}
+.work-card .paper-link{font-size:14px;padding:6px 12px}
+.study-intro .paper-links{margin-bottom:0}
+.study-intro .paper-link{border-color:#bca9cd;color:#725594}
+.study-intro .paper-link:hover{background:#f6f0fa}

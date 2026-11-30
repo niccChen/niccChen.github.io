@@ -27,3 +27,7 @@ The address above is a deployment target, not a verified live site. If the repos
 - The portrait was supplied by the site owner on October 20, 2026.
 - No phone number, resume download, invented paper links, or unverified Scholar profile is published.
 - All asset references are relative, so the site can also be hosted under a repository subpath.
+
+## Paper links
+
+Public paper resources are linked from the Research cards, the chart benchmark project card, and the corresponding detail pages. EPI-SST uses arXiv:2611.20352. ATSolver, Training-Time Multicalibration, and the chart benchmark use the owner-approved public read-only Drive manuscripts. Clinical / Partial Event Supervision is intentionally not publicly linked.
