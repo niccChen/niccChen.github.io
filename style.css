@@ -146,3 +146,26 @@ nav .wordmark{display:flex;align-items:center;flex-shrink:0}.site-logo{display:b
 .study-intro .paper-links{margin-bottom:0}
 .study-intro .paper-link{border-color:#bca9cd;color:#725594}
 .study-intro .paper-link:hover{background:#f6f0fa}
+/* Print / PDF export */
+@media print{
+@page{size:260mm 367.7mm;margin:12mm 10mm}
+*,*:before,*:after{-webkit-print-color-adjust:exact;print-color-adjust:exact;transition:none!important;animation:none!important}
+html{scroll-behavior:auto}
+body:after,.scroll-cue,.back,.study-jump,.lens-tabs{display:none!important}
+header{break-after:avoid}
+.projects-page:before{position:absolute}
+.projects-page>header{backdrop-filter:none}
+.home-page .landing-hero{min-height:0;padding:34px 0 24px}
+.lens-panel[hidden]{display:block!important}.lens-panel+.lens-panel{margin-top:18px}
+h1,h2,h3,.section-head,.stream-heading,.study-section-title{break-after:avoid}
+p,li{orphans:3;widows:3}
+.collage-card,.entry-card,.project-card,.work-card,.news-list li,.paper,.job,.skills,figure,.architecture-figure,.research-feature,.study-hero-figure,.study-wide-figure,.study-results-figure,.study-stats,.study-takeaway,.study-finding,.lens-panel,img{break-inside:avoid}
+.entry-card:hover,.work-card:hover,.project-card:hover{transform:none;box-shadow:none}
+footer{display:none!important}
+.home-page .home-explore{break-before:page;border-top:0}
+.listing-page,.detail-page{min-height:0}section{padding-bottom:0!important}
+.project-detail-image img{max-height:340px!important;object-fit:contain}
+.links,.paper-links,.project-actions{break-inside:avoid}
+.detail-page>p{font-size:15px;line-height:1.7}
+.eyebrow,.study-section-title span{break-after:avoid}
+}

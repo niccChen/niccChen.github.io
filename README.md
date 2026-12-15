@@ -32,4 +32,8 @@ The address above is a deployment target, not a verified live site. If the repos
 
 Public paper resources are linked from the Research cards, the chart benchmark project card, and the corresponding detail pages. EPI-SST uses arXiv:2611.20352. ATSolver, Training-Time Multicalibration, and the chart benchmark use the owner-approved public read-only Drive manuscripts. Clinical / Partial Event Supervision is intentionally not publicly linked.
 
-EPI-SST architecture updated from `model_overview.pdf`, the figure referenced in the arXiv source (2611.20352v1). A 3200px PNG is used in the homepage, Research card and detail page; the detail image opens the original vector PDF. ATSolver was checked against Figure 1 of its linked manuscript and is already current.
+EPI-SST architecture updated on December 14, 2026 to the AAAI 2027 proceedings version (`model_overview.pdf` from the camera-ready source). A 3200px PNG is used in the homepage, Research card and detail page; the detail image opens the original vector PDF. ATSolver was checked against Figure 1 of its linked manuscript and is already current.
+
+## PDF export
+
+Run `tools/export-pdf.sh` to export every public page into one PDF at `export/Yiyun-Chen-website.pdf` (git-ignored). It needs Google Chrome and the Python `pypdf` package. Print-only styles live in the `@media print` block at the end of `style.css`. In the PDF, links between site pages jump within the document, image links open on https://niccchen.github.io/, and each page has a bookmark.
